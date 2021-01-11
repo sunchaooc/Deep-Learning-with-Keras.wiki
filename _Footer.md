@@ -1,23 +1,15 @@
-111112222
+jupyterlab3.0 安装
 
+pip install jupyterlab==3.0
 
+会出现错误
+ERROR: Could not install packages due to an EnvironmentError: [WinError 5] 拒绝访问
 
-1
+解决方法方法
+pip install jupyterlab==3.0 --user
 
+安装成功
 
+jupyterlab3.0 启动
 
-
-1
-
-
-
-
-
-1
-
-
-
-
-
-
-1
+cmd--> jupyter-Lab
